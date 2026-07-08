@@ -1,41 +1,60 @@
-# 📊 Book Price Scraper & Excel Report Generator
+# 🐍 Python Portfolio — Web Scraping & Data Automation
 
-A Python automation tool that scrapes product data from an e-commerce site and generates a clean, formatted Excel report — useful for price monitoring, competitor analysis, and inventory tracking.
+A collection of Python projects showcasing web scraping, data cleaning, and Excel/report automation — the kind of work I do for freelance clients.
 
-## What it does
-- Scrapes book titles, prices, and ratings from multiple pages of a website
-- Cleans and structures raw scraped data
-- Generates an auto-formatted Excel report, sorted by price
-- Fully customizable for any e-commerce site (just update the URL and selectors)
+---
+
+## 📁 Project 1: Book Price Scraper
+**Files:** `book_scraper.py`, `book_report.xlsx`
+
+Scrapes book titles, prices, and ratings from an e-commerce-style website and generates a sorted, formatted Excel report.
+
+**Skills shown:** Basic web scraping, HTML parsing, Excel report generation
+
+---
+
+## 📁 Project 2: Quotes Scraper (Production-Level)
+**Files:** `quotes_scraper.py`, `quotes_data.json`, `quotes_data.csv`
+
+A more advanced scraper with production-ready features:
+- Retry logic for failed requests
+- Logging to track scraping progress and errors
+- Duplicate removal
+- Exports to both JSON and CSV formats
+
+**Skills shown:** Robust error handling, logging, multi-format data export — the kind of reliability clients expect for ongoing data collection tasks.
+
+---
+
+## 📁 Project 3: Sales Report Automation (Excel + Charts)
+**Files:** `sales_report_automation.py`, `sales_report.xlsx`
+
+Takes raw sales data and generates a professional, multi-sheet Excel report with:
+- Formatted tables with colored headers
+- Auto-calculated summaries (by product, by region)
+- Embedded bar chart and pie chart — built directly inside Excel
+
+**Skills shown:** Business reporting automation, data aggregation, Excel chart generation. This is the kind of tool that turns hours of manual reporting into a one-click script.
+
+---
 
 ## Tech Stack
-- **Python** – core scripting
-- **Requests** – fetching web pages
-- **BeautifulSoup** – parsing HTML and extracting data
-- **Pandas** – data cleaning and structuring
-- **OpenPyXL** – Excel report generation with formatting
+- **Python** — core scripting
+- **Requests / BeautifulSoup** — web scraping
+- **Pandas** — data cleaning and analysis
+- **OpenPyXL** — Excel generation, formatting, and charts
+- **JSON / CSV** — structured data export
+- **Logging** — production-level error tracking
 
-## Example Use Case
-Businesses often need to track competitor pricing or organize product catalogs from supplier websites. This script automates that entire process — turning a manual, hours-long task into a script that runs in seconds.
-
-## How to Run
-```bash
-pip install requests beautifulsoup4 openpyxl pandas
-python book_scraper.py
-```
-
-## Sample Output
-The script generates `book_report.xlsx` with:
-- Product title
-- Price (cleaned, numeric)
-- Rating
-- Timestamp of when data was scraped
+---
 
 ## Available for Freelance Work
+
 I build custom web scrapers and Excel/data automation tools for businesses. If you need:
-- Price monitoring tools
+- Price or competitor monitoring
 - Lead generation scrapers
-- Automated Excel/report generation
+- Automated Excel/business reports with charts
 - Any repetitive data task automated
 
-Feel free to reach out!
+Feel free to reach out — I'm ready to start right away.
+
